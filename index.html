@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tower Defense Game</title>
+        <link href="style.css" rel="stylesheet" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="collision.js"></script>
+    </head>
+    <body>
+        <!-- Header with game logo -->
+        <header class="center">
+            <img src="images/logo.png" id="logo" />
+            <h1>Dragon Crusade</h1>
+        </header>
+        <section class="center">
+            <!-- Where the slideshow is -->
+            <div id="landing">
+                <!-- Lesson 6 - HW2 -->
+                <img src="images/banner3.png">
+                <a href="game.html">
+                    <button>Enter Game</button>
+                </a>
+            </div>
+        </section>
+        <footer>
+            2023 Created by CodeWizardsHQ 
+        </footer>
+        <script>
+            // Lesson 6 - HW2
+            function slideShow() {
+                if (imageNum > 3) {
+                  imageNum = 1;
+                }
+                $('#landing > img').attr("src", "images/banner" + imageNum + ".png");
+                imageNum = imageNum + 1;
+            }
+            
+            var imageNum = 1;
+            setInterval(slideShow, 4000);
+         </script>
+    </body>
+</html>

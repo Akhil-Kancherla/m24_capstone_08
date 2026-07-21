@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=MedievalSharp&display=swap');
+
+/* Lesson 5 */
+:root {
+    --black: #000000;
+    --green: #2E3A35;
+    --orange: #d35400;
+    --light-orange: #e67e22;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    background: var(--black);
+    font-family: 'MedievalSharp', cursive;
+}
+
+header {
+    height: 10vh;
+    background: var(--green); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+header > img {
+    height: 80%;
+    width: auto;
+}
+
+main {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#canvas {
+    border: 2px solid var(--green);
+    height: 550px;
+    width: 1000px;
+    background: url('images/bg.png');
+    background-size: cover;
+    position: relative;
+    font-size: 25px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.castle {
+    height: 100px;
+    position: absolute;
+    left: 15px;
+}
+
+.tower {
+    height: 125px;
+    position: absolute;
+    top: 125px;
+}
+
+#castle1 {
+    top: 315px;
+}
+
+#castle2 {
+    top: 425px;
+}
+
+#tower1 {
+    left: 200px
+}
+
+#tower2 {
+    left: 400px;
+}
+
+/* Lesson 5 - HW1 */
+#tower3 {
+    left: 600px;
+}
+
+#tower4 {
+    left: 800px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    max-height: 40px;
+    width: 100vw;
+    background: var(--green);
+    position: absolute;
+    bottom: 0;
+    color: white;
+}
+
+/* Lesson 6 */
+#menu {
+    background: url('images/menu.png');
+    background-size: cover;
+    height: 400px;
+    width: 525px;
+    font-size: 20px;
+    z-index: 1;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#menu > * {
+  max-width: 80%;
+  text-align: center;
+}
+
+.dragon {
+    position: absolute;
+    left: 1000px;
+    top: 300px;
+    height: 100px;
+}
+
+/* Lesson 6 - Bonus */
+.decor {
+    position: absolute;
+    height: 75px;
+}
+
+#decor1 {
+    top: 265px;
+    left: 75px;
+}
+
+#decor2 {
+    top: 295px;
+    left: 450px;
+}
+
+#decor3 {
+    top: 225px;
+    left: 875px;
+}
+
+/* Lesson 6 - HW1 */
+button {
+    padding: 18px;
+    margin: 20px;
+    border-radius: 12px;
+    font-size: 24px;
+    cursor: pointer;
+    font-family: 'Caprasimo', cursive;
+    background-color:var(--orange);
+    color: white;
+}
+
+button:hover {
+    background-color: var(--light-orange);
+    transition: 0.3s all ease;
+}
+
+/* Lesson 6 - HW2 */
+#landing > img {
+    width: 100%;
+    height: auto;
+}
+
+#landing > * {
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+}
+
+/* Lesson 7 */
+.arrow {
+    position: absolute;
+    height: 75px;
+}
+
+#game-stats > div {
+    background-image: url('images/menu-small.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 30px;
+    position: absolute;
+    padding: 10px;
+    left: 15px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#health {
+    top: 10px;
+}
+
+#game-stats > div > img {
+    height: 20px;
+}
+
+/* Lesson 7 - HW2 */
+#coins {
+    top: 60px;   
+}
+
+#time-left {
+    top: 110px;
+}
+
+#high-score {
+    position: relative;
+    top: 10px;
+    left: 820px;
+}
+
+
+.powerup {
+    position: absolute;
+    height: 50px;
+    left: 1000px;
+}
+
+#end-image {
+    height: 100px;
+}
+
+#menu > a {
+    color: var(--green);
+    text-decoration: none;
+    font-size: 22px;
+}
+
+#menu > a:hover {
+    text-decoration: underline;
+}
+

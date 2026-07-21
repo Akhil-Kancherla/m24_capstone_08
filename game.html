@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Dragon Crusade</title>
+        <link href="style.css" rel="stylesheet" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Lesson 6 -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+      <!-- Lesson 7 -->
+      <script src="collision.js"></script>
+    </head>
+    <body>
+        <header>
+            <img src="images/logo.png" />
+            <h1>Dragon Crusade</h1>
+        </header>
+        <main>
+            <div id="canvas">
+                <!-- Lesson 6 -->
+                <div id="menu">
+                    <h2>Welcome to Dragon Crusade</h2>
+                    <p>Defend the kingdom from the dragons before the time runs out</p>
+                    <p>Click the towers at the top to shoot arrows before they reach the castles</p>
+                    <button id="start-button">Begin</button>
+                </div>
+                
+                <!-- Lesson 5 -->
+                <img src="images/castle1.png" class="castle" id="castle1">
+                <img src="images/castle3.png" class="castle" id="castle2">
+                <img src="images/tower1.png" class="tower" id="tower1">
+                <img src="images/tower2.png" class="tower" id="tower2">
+                <!-- Lesson 5 HW1 -->
+                <img src="images/tower4.png" class="tower" id="tower3">
+                <img src="images/tower5.png" class="tower" id="tower4">
+                <!-- Lesson 6 - Bonus -->
+                <img src="images/decor1.png" class="decor" id="decor1">
+                <img src="images/decor4.png" class="decor" id="decor2">
+                <img src="images/decor2.png" class="decor" id="decor3">
+              
+                <!-- Lesson 7 -->
+              <div id="high-score"></div>  
+              <div id="game-stats">
+                  <div id = "time-left">
+                    <img src="images/clock.png">
+                    <div id="num-time"></div>
+                  </div>
+                  
+                    <div id="health">
+                        <img src="images/health.png">
+                        <div id="num-health">10</div>
+                    </div>
+                    <!-- Lesson 7 - HW2 -->
+                    <div id="coins">
+                        <img src="images/coin.png">
+                        <div id="num-coins">0</div>
+                    </div>
+                </div>
+                
+            </div>
+        </main>
+        <footer>
+            2025 Created by CodeWizardsHQ 
+        </footer>
+        <!-- Lesson 6 -->
+        <script src="game.js"></script>
+    </body>
+</html>
